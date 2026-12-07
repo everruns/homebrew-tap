@@ -8,11 +8,11 @@ class Everruns < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/everruns/everruns/releases/download/v0.53.1/everruns-aarch64-apple-darwin.tar.gz"
-      sha256 "60200a3c31ab178d6ebc60cd249bf36d4e219fb66cfeca6f2239b2d95417acec"
+      url "https://github.com/everruns/everruns/releases/download/v0.54.0/everruns-aarch64-apple-darwin.tar.gz"
+      sha256 "62d282a6e350e5bc9c0cdf191248bdbb65157aaa46c7ab7a2acad5f0c898cbca"
     else
-      url "https://github.com/everruns/everruns/releases/download/v0.53.1/everruns-x86_64-apple-darwin.tar.gz"
-      sha256 "a39046cb87e64003204fdb247f9af58ba36f33d6002e48d5e740c833f16a3a7c"
+      url "https://github.com/everruns/everruns/releases/download/v0.54.0/everruns-x86_64-apple-darwin.tar.gz"
+      sha256 "d21d11361981951af65615b687b2fa4332e4f2bdc28a5df3134413dd6fc2b3ae"
     end
   end
 
@@ -21,8 +21,8 @@ class Everruns < Formula
     if Hardware::CPU.arm?
       odie "Linux ARM is not supported by this formula"
     else
-      url "https://github.com/everruns/everruns/releases/download/v0.53.1/everruns-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0e8dc7615eb7799fc6834c814bc98e7f89c417d9f85125026f616d6f7283412d"
+      url "https://github.com/everruns/everruns/releases/download/v0.54.0/everruns-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8fb633ddbd55a2467d4aac80c399d7f934082f500a6a20fa781c90acf69e4715"
     end
   end
 
