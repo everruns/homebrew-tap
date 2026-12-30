@@ -18,6 +18,8 @@ jobs:
         run: |
           mkdir -p "$(brew --repository)/Library/Taps/everruns"
           ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/everruns/homebrew-tap"
+          # Homebrew 6 refuses to load non-official taps until trusted; this is our own tap.
+          brew trust everruns/tap
 
       - name: Discover formulae
         id: formulae
