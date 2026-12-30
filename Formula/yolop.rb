@@ -22,8 +22,10 @@ class Yolop < Formula
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/everruns/yolop/releases/download/v0.24.0/yolop-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "c0121b90b4800d897cf95060c5679f5c9e9930d334980e33717790f6c3388e04"
+    on_intel do
+      url "https://github.com/everruns/yolop/releases/download/v0.24.0/yolop-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c0121b90b4800d897cf95060c5679f5c9e9930d334980e33717790f6c3388e04"
+    end
   end
 
   def install

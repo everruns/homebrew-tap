@@ -18,8 +18,10 @@ class Bashkit < Formula
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/everruns/bashkit/releases/download/v0.26.0/bashkit-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "7ac114d0f88589bad3aed8550382867e7c8df0062d4d7b06904b75a4e9219c60"
+    on_intel do
+      url "https://github.com/everruns/bashkit/releases/download/v0.26.0/bashkit-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7ac114d0f88589bad3aed8550382867e7c8df0062d4d7b06904b75a4e9219c60"
+    end
   end
 
   def install
