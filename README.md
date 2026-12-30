@@ -20,6 +20,7 @@ brew upgrade everruns
 | Formula | Description |
 |---------|-------------|
 | `everruns` | CLI for Everruns — run durable AI agents reliably and scalably |
+| `markkit` | [Markkit](https://github.com/everruns/markkit) document-to-Markdown CLI; installs `mk` and `markkit`. Conflicts with homebrew-core `mk`. Updated by Markkit's release workflow |
 
 ## Updating Formulae
 

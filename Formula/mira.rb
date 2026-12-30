@@ -22,8 +22,10 @@ class Mira < Formula
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/everruns/mira/releases/download/v0.5.0/mira-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "b69d1a9af34d83aae87aad2453cf642739de9e0859e043b2b6571839ef7462fc"
+    on_intel do
+      url "https://github.com/everruns/mira/releases/download/v0.5.0/mira-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b69d1a9af34d83aae87aad2453cf642739de9e0859e043b2b6571839ef7462fc"
+    end
   end
 
   def install

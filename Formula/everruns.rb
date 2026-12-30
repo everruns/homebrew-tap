@@ -18,9 +18,7 @@ class Everruns < Formula
 
   on_linux do
     depends_on arch: :x86_64
-    if Hardware::CPU.arm?
-      odie "Linux ARM is not supported by this formula"
-    else
+    on_intel do
       url "https://github.com/everruns/everruns/releases/download/v0.55.0/everruns-x86_64-unknown-linux-gnu.tar.gz"
       sha256 "d47a69aaff1201433f27427eba49a677bd27744b351fd6e7ed1e87e34dd41bca"
     end
