@@ -8,20 +8,20 @@ class Markkit < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/everruns/markkit/releases/download/v0.4.0/markkit-aarch64-apple-darwin.tar.gz"
-      sha256 "9e56ce0136a6b2f5d0862c9681a8266b4c159ed19d2dc171c69d4c83b77fb49a"
+      url "https://github.com/everruns/markkit/releases/download/v0.5.0/markkit-aarch64-apple-darwin.tar.gz"
+      sha256 "70994f2da2f7b7d1092c62ef6b286b2d7528ad55af22b9672c59626433224415"
     end
     on_intel do
-      url "https://github.com/everruns/markkit/releases/download/v0.4.0/markkit-x86_64-apple-darwin.tar.gz"
-      sha256 "c5c0c7f3117603d5b36f95582aa766a01f83bce8941bdadbbceda2a96c7d080b"
+      url "https://github.com/everruns/markkit/releases/download/v0.5.0/markkit-x86_64-apple-darwin.tar.gz"
+      sha256 "93acaf5ee65a215c535a53b8381c3738eeaf9a45bd9d273266a9572b51e4a415"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
     on_intel do
-      url "https://github.com/everruns/markkit/releases/download/v0.4.0/markkit-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a291ab6bede5f050573d1ff562fd83823c8e3f58ee27a625cf4045c8cfea3eff"
+      url "https://github.com/everruns/markkit/releases/download/v0.5.0/markkit-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "746cbac5eefc01a1b98db0cd90f08b6ef9bf18bf292501afc50feccfe20dd879"
     end
   end
 
