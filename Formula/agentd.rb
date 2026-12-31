@@ -5,8 +5,10 @@ class Agentd < Formula
 
   on_macos do
     depends_on arch: :arm
-    url "https://github.com/everruns/agentd/releases/download/v0.1.2/agentd-darwin-arm64.tar.gz"
-    sha256 "9ec4e7b44b858d12a456198d83d73cd3b9cf8f0224d431f355f87ad2f26df3ae"
+    on_arm do
+      url "https://github.com/everruns/agentd/releases/download/v0.1.2/agentd-darwin-arm64.tar.gz"
+      sha256 "9ec4e7b44b858d12a456198d83d73cd3b9cf8f0224d431f355f87ad2f26df3ae"
+    end
   end
 
   on_linux do
